@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-28",
+ "run": "https://github.com/mccode-dev/McCode/actions/runs/52190084716",
+ "columns": {
+  "mpi_x_auto_antlr_ubuntu-latest_openmpi_1e6_Linux": {
+   "tests": 798,
+   "no_test": 52,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 1,
+   "failed": [
+    "ILL_H143_LADI"
+   ],
+   "walltime": "3:27:14",
+   "label": "mcstas-3.99.99_mpi_x_auto_antlr_ubuntu-latest_openmpi_1e6_Linux_d1772ecf6968"
+  },
+  "mpi_x_auto_classic_ubuntu-24.04_openmpi_debian_1e6_Linux": {
+   "tests": 798,
+   "no_test": 52,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 1,
+   "failed": [
+    "ILL_H143_LADI"
+   ],
+   "walltime": "1:19:53",
+   "label": "mcstas-3.99.99_mpi_x_auto_classic_ubuntu-24.04_openmpi_debian_1e6_Linux_571160493fe3"
+  },
+  "mpi_x_auto_classic_ubuntu-latest_openmpi_1e6_Linux": {
+   "tests": 798,
+   "no_test": 52,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 1,
+   "failed": [
+    "ILL_H143_LADI"
+   ],
+   "walltime": "1:49:04",
+   "label": "mcstas-3.99.99_mpi_x_auto_classic_ubuntu-latest_openmpi_1e6_Linux_0e272670f448"
+  },
+  "mpi_x_auto_classic_windows-latest_msmpi_1e6_Windows": {
+   "tests": 797,
+   "no_test": 52,
+   "compile_err": 0,
+   "run_err": 0,
+   "value_off": 1,
+   "failed": [
+    "ILL_H143_LADI"
+   ],
+   "walltime": "3:03:47",
+   "label": "mcstas-3.99.99_mpi_x_auto_classic_windows-latest_msmpi_1e6_Windows_52b48a88e77a"
+  }
+ }
+}
